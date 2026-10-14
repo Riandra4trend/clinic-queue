@@ -1,0 +1,22 @@
+export const QUERY_KEY = {
+	SESSION: ["session"],
+	DEMO: ["demo"],
+	CLINICS: ["clinics"],
+	clinic: (slug: string): readonly string[] => ["clinic", slug],
+	slots: (slug: string, doctorId: string, date: string): readonly string[] => ["slots", slug, doctorId, date],
+	status: (token: string): readonly string[] => ["status", token],
+	queue: (clinicId: string): readonly string[] => ["queue", clinicId],
+	appointments: (clinicId: string, date: string): readonly string[] => ["appointments", clinicId, date],
+	outbox: (clinicId: string): readonly string[] => ["outbox", clinicId],
+	checkInQr: (clinicId: string): readonly string[] => ["check-in-qr", clinicId],
+	noShow: (clinicId: string): readonly string[] => ["insights", "no-show", clinicId],
+	wait: (clinicId: string): readonly string[] => ["insights", "wait", clinicId],
+	audit: (clinicId: string): readonly string[] => ["audit", clinicId],
+	replay: (clinicId: string, seq: number | null): readonly (string | number | null)[] => [
+		"replay",
+		clinicId,
+		seq,
+	],
+	catalog: (clinicId: string, part: string): readonly string[] => ["catalog", clinicId, part],
+	statusLink: (clinicId: string, ticketId: string): readonly string[] => ["status-link", clinicId, ticketId],
+} as const;

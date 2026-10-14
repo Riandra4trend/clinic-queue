@@ -1,0 +1,15 @@
+{
+	"name": "@clinic-queue/e2e",
+	"version": "0.0.0",
+	"private": true,
+	"description": "Playwright journeys against the production build served by the API, which also capture docs/screenshots",
+	"type": "module",
+	"scripts": {
+		"test": "playwright test --project=journeys",
+		"screenshots": "playwright test --project=screenshots",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@playwright/test": "1.64.0"
+	}
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@layer base {
+	html {
+		font-family: var(--font-sans);
+		color: var(--color-ink);
+		background: var(--color-mist);
+		-webkit-font-smoothing: antialiased;
+		text-rendering: optimizeLegibility;
+	}
+
+	body {
+		min-height: 100dvh;
+		margin: 0;
+	}
+
+	:focus-visible {
+		outline: 3px solid var(--color-teal);
+		outline-offset: 2px;
+	}
+}
+
+@layer utilities {
+	.tabular {
+		font-variant-numeric: tabular-nums;
+		font-feature-settings: "tnum" 1;
+	}
+
+	.ticket-glyphs {
+		font-variant-numeric: tabular-nums slashed-zero;
+		font-feature-settings:
+			"tnum" 1,
+			"zero" 1;
+		letter-spacing: -0.02em;
+	}
+}
+
+@keyframes call-pulse {
+	0% {
+		box-shadow: 0 0 0 0 rgb(232 80 91 / 0.55);
+	}
+	70% {
+		box-shadow: 0 0 0 18px rgb(232 80 91 / 0);
+	}
+	100% {
+		box-shadow: 0 0 0 0 rgb(232 80 91 / 0);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.animate-call {
+		animation: call-pulse 1.6s ease-out 3;
+	}
+
+	.animate-live {
+		animation: live-blink 2s ease-in-out infinite;
+	}
+}
+
+@keyframes live-blink {
+	50% {
+		opacity: 0.35;
+	}
+}

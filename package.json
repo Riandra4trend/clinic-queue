@@ -1,0 +1,43 @@
+{
+	"name": "clinic-queue",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Appointments, walk-in check-in and a live, fair queue for Indonesian clinics, with an event-sourced queue engine, honest wait ranges and privacy-safe public screens",
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"workspaces": [
+		"packages/contracts",
+		"api",
+		"web",
+		"e2e"
+	],
+	"scripts": {
+		"setup": "npm install && npm run db:reset",
+		"dev:api": "npm run dev -w @clinic-queue/api",
+		"dev:web": "npm run dev -w @clinic-queue/web",
+		"start": "npm run start -w @clinic-queue/api",
+		"db:migrate": "npm run db:migrate -w @clinic-queue/api",
+		"db:seed": "npm run db:seed -w @clinic-queue/api",
+		"db:reset": "npm run db:reset -w @clinic-queue/api",
+		"lint": "biome check . && node scripts/check-dashes.mjs && node scripts/check-return-types.mjs",
+		"lint:fix": "biome check --write .",
+		"format": "biome format --write .",
+		"typecheck": "npm run typecheck -w @clinic-queue/contracts && npm run typecheck -w @clinic-queue/api && npm run typecheck -w @clinic-queue/web && npm run typecheck -w @clinic-queue/e2e",
+		"test": "npm run test:api && npm run test:web",
+		"test:api": "npm run test -w @clinic-queue/api",
+		"test:web": "npm run test -w @clinic-queue/web",
+		"test:e2e": "npm run test -w @clinic-queue/e2e",
+		"screenshots": "npm run screenshots -w @clinic-queue/e2e",
+		"build": "npm run build -w @clinic-queue/web && npm run build -w @clinic-queue/api",
+		"bench": "npm run bench -w @clinic-queue/api",
+		"compose:config": "docker compose config --quiet",
+		"ci": "npm run lint && npm run typecheck && npm run test && npm run build"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.15",
+		"@types/node": "24.19.2",
+		"typescript": "5.9.3"
+	}
+}

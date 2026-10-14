@@ -1,0 +1,52 @@
+@theme {
+	--color-teal: #0f766e;
+	--color-teal-strong: #115e59;
+	--color-teal-soft: #ccfbf1;
+	--color-mist: #f0fdfa;
+	--color-ink: #134e4a;
+	--color-ink-muted: #3f6f6a;
+	--color-surface: #ffffff;
+	--color-line: #cfe7e3;
+	--color-line-strong: #5f8f8a;
+	--color-coral: #e8505b;
+	--color-coral-soft: #fde8ea;
+	--color-amber: #b45309;
+	--color-amber-ink: #92400e;
+	--color-amber-soft: #fef3c7;
+	--color-danger: #b42318;
+	--color-danger-soft: #fef2f2;
+	--color-tv-bg: #134e4a;
+	--color-tv-text: #ffffff;
+	--color-tv-card: #1d5752;
+	--color-tv-muted: #ccfbf1;
+	--color-tv-notice: #fde68a;
+
+	--font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+	--text-tv-xs: clamp(0.875rem, min(1.55vh, 0.97vw), 1.4rem);
+	--text-tv-xs--line-height: 1.43;
+	--text-tv-sm: clamp(1rem, min(1.75vh, 1.1vw), 1.6rem);
+	--text-tv-sm--line-height: 1.5;
+	--text-tv-md: clamp(1.125rem, min(1.95vh, 1.24vw), 1.8rem);
+	--text-tv-md--line-height: 1.55;
+	--text-tv-lg: clamp(1.25rem, min(2.2vh, 1.38vw), 2rem);
+	--text-tv-lg--line-height: 1.4;
+	--text-tv-xl: clamp(1.65rem, min(2.9vh, 1.8vw), 2.75rem);
+	--text-tv-xl--line-height: 1.25;
+	--text-tv-2xl: clamp(2.25rem, min(3.95vh, 2.48vw), 3.75rem);
+	--text-tv-2xl--line-height: 1.1;
+	--text-tv-3xl: clamp(2.75rem, min(4.85vh, 3vw), 4.5rem);
+	--text-tv-3xl--line-height: 1;
+	--text-tv-4xl: clamp(2.5rem, min(7.5vh, 4.7vw), 4.75rem);
+	--text-tv-4xl--line-height: 1.25;
+	--text-tv-5xl: clamp(6rem, min(25vh, 15vw), 15rem);
+	--text-tv-5xl--line-height: 1;
+
+	--radius-sm: 0.5rem;
+	--radius-md: 0.75rem;
+	--radius-lg: 1rem;
+	--radius-xl: 1.5rem;
+
+	--shadow-card: 0 1px 2px rgb(19 78 74 / 0.06), 0 4px 16px rgb(19 78 74 / 0.06);
+	--shadow-raised: 0 2px 4px rgb(19 78 74 / 0.08), 0 12px 32px rgb(19 78 74 / 0.12);
+}
